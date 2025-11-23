@@ -23,6 +23,8 @@ A smart, voice-activated personal trainer that runs entirely in your browser. Th
 * **AI/CV**: TensorFlow.js / MoveNet (Pose Detection)
 * **Voice**: Web Speech API (SpeechRecognition & SpeechSynthesis)
 
+vercel link for GYM Assistant Ai :- gym-assistant-ai.vercel.app
+
 ## 🚀 Installation & Setup
 
 ### 1. Prerequisites
